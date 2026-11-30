@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Delicious Bites</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>🍴Delicious Bites<br>
+                <span>Good Food Mood</span>
+            </h1>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact-us">Contact Us</a>
+            </nav>
+
+            <button onclick="orderFood('Order Now')">
+                Order On WhatsApp
+            </button>
+        </div>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="home">
+        <div class="home-text">
+            <h1>Welcome to<br>
+                Delicious<span>Bites</span>
+            </h1>
+
+            <h2><i>Tasty food, Fresh ingredients, Always delicious</i></h2>
+
+            <a href="#menu" class="hero-btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+
+            <p>
+                Delicious Bites is a family restaurant that serves
+                fresh, delicious and affordable food.
+                Our goal is to make you happy with every meal.
+            </p>
+
+            <a href="#menu" class="learn-btn">Learn More</a>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu">
+        <h2 class="section-title">Our Menu</h2>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img src="najib.jpg" alt="Pizza">
+                <h2>Pizza</h2>
+                <p>$8.99</p>
+                <button onclick="orderFood('Pizza')">Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <img src="pasta.jpg" alt="Pasta">
+                <h2>Pasta</h2>
+                <p>$7.99</p>
+                <button onclick="orderFood('Pasta')">Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <img src="Salad.jpg" alt="Salad">
+                <h2>Salad</h2>
+                <p>$4.99</p>
+                <button onclick="orderFood('Salad')">Order Now</button>
+            </div>
+
+            <div class="food-card">
+                <img src="Asho.jpg" alt="Special Pizza">
+                <h2>Special Pizza</h2>
+                <p>$8.99</p>
+                <button onclick="orderFood('Special Pizza')">Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">OUR GALLERY</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-us">
+                <img src="najib.jpg" alt="Pizza">
+                <h2>Pizza</h2>
+                <p>$8.99</p>
+            </div>
+
+            <div class="gallery-us">
+                <img src="pasta.jpg" alt="Pasta">
+                <h2>Pasta</h2>
+                <p>$7.99</p>
+            </div>
+
+            <div class="gallery-us">
+                <img src="Salad.jpg" alt="Salad">
+                <h2>Salad</h2>
+                <p>$4.99</p>
+            </div>
+
+            <div class="gallery-us">
+                <img src="Asho.jpg" alt="Pizza">
+                <h2>Special Pizza</h2>
+                <p>$8.99</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact-us" class="contact">
+        <div class="contact-text">
+            <h1>Contact Us</h1>
+            <p>📞 +254793009575</p>
+            <p>🌎 Nairobi, Kenya</p>
+            <p>✉ an063311@gmail.com</p>
+
+            <button onclick="orderFood('Hello, I want to contact you')">
+                Contact On WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer">
+
+            <div class="footer-us">
+                <h1>🍴Delicious<span>Bites</span></h1>
+            </div>
+
+            <div class="footer-us">
+                <p>2026 Delicious Bites. All rights reserved.</p>
+            </div>
+
+            <div class="footer-us">
+                <button onclick="orderFood('Order Now')">
+                    Order On WhatsApp
+                </button>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>

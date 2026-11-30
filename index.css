@@ -1,0 +1,384 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf0;
+}
+
+/* HEADER */
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px 5%;
+    background: lightskyblue;
+}
+
+.logo h1 {
+    font-size: 25px;
+}
+
+.logo span {
+    font-size: 18px;
+    color: red;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 12px;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: red;
+    color: white;
+    border-radius: 5px;
+}
+
+.logo button {
+    padding: 12px;
+    background: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.logo button:hover {
+    background: blue;
+}
+
+/* HOME */
+
+.home-text {
+    background-image: url("mow.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    padding: 80px 8%;
+}
+
+.home-text h1 {
+    font-size: 50px;
+    color: white;
+}
+
+.home-text h2 {
+    color: white;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.home-text span {
+    color: red;
+}
+
+.hero-btn {
+    background: red;
+    color: white;
+    padding: 15px 25px;
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero-btn:hover {
+    background: blue;
+}
+
+/* ABOUT */
+
+.container {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.container h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.container p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.learn-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* MENU */
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    color: red;
+    padding: 30px 10px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    padding: 30px 5%;
+    justify-items: center;
+}
+
+.food-card {
+    box-shadow: 0 3px 20px lightblue;
+    width: 100%;
+    max-width: 230px;
+    padding: 15px;
+    border-radius: 15px;
+    background: floralwhite;
+    text-align: center;
+}
+
+.food-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-card h2 {
+    margin: 12px 0;
+}
+
+.food-card p {
+    margin-bottom: 12px;
+}
+
+.food-card button {
+    background: orange;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.food-card button:hover {
+    background: blue;
+    color: white;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    padding: 30px 5%;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.gallery-us {
+    box-shadow: 0 3px 20px lightblue;
+    padding: 15px;
+    border-radius: 15px;
+    background: white;
+}
+
+.gallery-us img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery-us h2 {
+    margin: 10px 0;
+}
+
+
+
+.contact {
+    text-align: center;
+    background: purple;
+    padding: 40px 15px;
+}
+
+.contact-text h1 {
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.contact-text p {
+    font-size: 20px;
+    color: white;
+    margin: 15px;
+}
+
+.contact button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 20px;
+    background: black;
+    padding: 25px 5%;
+}
+
+.footer h1 {
+    font-size: 25px;
+    color: white;
+}
+
+.footer span {
+    color: red;
+}
+
+.footer p {
+    color: white;
+}
+
+.footer button {
+    color: white;
+    background: red;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.footer button:hover {
+    background: blue;
+}
+
+@media screen and (max-width: 900px) {
+    .food-container,
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .logo {
+        justify-content: center;
+    }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .logo {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .home-text {
+        min-height: 350px;
+        padding: 60px 20px;
+    }
+
+    .home-text h1 {
+        font-size: 35px;
+    }
+
+    .home-text h2 {
+        font-size: 16px;
+    }
+
+    .container h2 {
+        font-size: 28px;
+    }
+
+    .container p {
+        font-size: 16px;
+    }
+
+    .food-container,
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    .food-card {
+        padding: 10px;
+    }
+
+    .food-card img {
+        height: 120px;
+    }
+
+    .gallery-us {
+        padding: 8px;
+    }
+
+    .gallery-us img {
+        height: 120px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .contact-text p {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    .food-container,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+s
